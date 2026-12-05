@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e2a78">
+  <link rel="canonical" href="https://forgottenfoxy.github.io/myverse-legal/privacy-policy/">
+  <title>MyVerse privacy policy</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.65 system-ui, sans-serif; color: #24243a; background: #f8f8fc; }
+    header { padding: 38px 20px; text-align: center; color: #fff; background: #1e2a78; }
+    header h1 { margin: 0 0 6px; }
+    main { max-width: 820px; margin: 28px auto; padding: 0 18px; }
+    nav, section { margin-bottom: 18px; padding: 22px; background: #fff; border-radius: 12px; }
+    h2 { margin-top: 0; color: #1e2a78; }
+    a { color: #5142bd; }
+    footer { padding: 24px; text-align: center; color: #666; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MyVerse</h1>
+    <p>Privacy policy</p>
+  </header>
+  <main>
+    <nav aria-label="Legal pages">
+      <a href="../">MyVerse deletion information</a> ·
+      <a href="../delete-account/">Account and content deletion</a>
+    </nav>
+    <p><strong>Developer:</strong> Arakys · <strong>Last updated:</strong> December 2026</p>
+
+    <section>
+      <h2>Information handled by MyVerse</h2>
+      <p>MyVerse is a social and community app. Depending on features you use and details you choose to provide, the app handles:</p>
+      <ul>
+        <li>Account and authentication information, including email address and account identifiers.</li>
+        <li>Profile information such as username, display name, avatar, biography, interests and optional details you enter.</li>
+        <li>Community memberships, roles, settings and interactions, including posts, comments, likes, reactions, polls, bookmarks and notifications.</li>
+        <li>Direct and community messages, reply previews, images, videos and other media you upload or share.</li>
+        <li>Reports, moderation and safety records, blocks, and information needed to investigate abuse or enforce community rules.</li>
+        <li>Technical and security information processed by app infrastructure, such as request, network and service-operation metadata. A location detail you choose to add to a profile or content may also be personal information.</li>
+      </ul>
+      <p>Direct messages are not end-to-end encrypted. Other conversation participants can see message content and may retain their own copies. Authorized service operations and moderation may also require access to relevant records under applicable controls.</p>
+    </section>
+
+    <section>
+      <h2>Why information is used and where it goes</h2>
+      <h3>Firebase and Google Cloud</h3>
+      <p>The app source uses Firebase Authentication, Firestore and Storage for sign-in, application records and uploaded media. Those data are transmitted to Google-operated services to provide these features. Google may act as a processor or service provider for covered Firebase customer data under the applicable service terms; that does not automatically describe Firebase Service Data, Google Analytics, or every other Google processing activity. The Firebase console data-privacy setting was observed enabled to let Google use Firebase Service Data for analysis, insights and recommendations and to improve non-Firebase Google services. That setting concerns Firebase Service Data and does not establish that Analytics events are collected. The exact data categories, scope, products and contractual terms for a deployed project must be considered separately.</p>
+      <h3>Community discovery (Gemini)</h3>
+      <p>The current server source contains a Gemini API-key integration for community discovery. When the Discover screen loads and the endpoint runs with its key configured, it sends the user's interest strings to Gemini as part of a community-suggestion prompt. The inspected request does not include the user's account ID, messages, images or full profile. The source uses Google's Gemini Developer API client, not a Vertex AI client; actual deployment, billing status and applicable terms have not been independently verified. Google's retention and use terms differ between paid and unpaid Gemini API service. Account deletion in MyVerse does not send a Gemini data-deletion request. Do not enter sensitive or confidential personal information as an interest.</p>
+      <h3>GIF search (GIPHY)</h3>
+      <p>When you search for a GIF in a direct-message screen, the app sends the search text directly from your device to GIPHY's API. The app also loads preset and user-shared GIPHY media directly from GIPHY media URLs in messaging, profile and rich-text content surfaces; those requests expose ordinary network metadata to GIPHY. User-shared external-media URLs may also load from their host and expose request metadata. The inspected code does not add your MyVerse account ID or message text to the API search request. GIPHY's own privacy policy says it may collect IP address, device identifiers, search query and cookie information and use data for service delivery, security and improvement. Its processing and retention are governed by GIPHY's terms and policy; MyVerse account deletion does not submit a request to erase GIPHY records.</p>
+      <h3>Analytics</h3>
+      <p>The Firebase project is linked to a Google Analytics property, but the inspected app source and Android client configuration contained no Firebase Analytics SDK, event-logging call or user-ID call. A linked property or measurement ID does not by itself prove that the published app sends Analytics events. We have not verified collection from every distributed build or Google Signals and advertising-related settings. The property retention settings observed were two months for event data and fourteen months for user data; these settings do not prove that a particular event or user identifier was collected.</p>
+    </section>
+
+    <section>
+      <h2>Retention and deletion</h2>
+      <p>Use Settings &gt; Delete Account to request account deletion. The request runs asynchronously, and no fixed completion time is promised. The deletion workflow removes or redacts data where ownership can be established and safely processed. Shared community content and other people's records are preserved where needed. Individual posts, comments and messages can also be removed or redacted through available in-app controls; those controls may leave separate comments, replies, tombstones, references or uploaded Storage objects. See the <a href="../delete-account/">account and content deletion page</a> for the current behavior and support process.</p>
+      <p>Moderation reports may remain while an investigation is open. Reopened reports are active. For a report whose closure is verified by the server, the 90-day retention period starts after closure, not when the report or deletion request was created. Actual purge may be later. Historical reports with an unverified closure may require operator review and have no guaranteed deletion date. Some report fields are pseudonymized to preserve safety context; pseudonymization is not a guarantee of irreversible anonymization.</p>
+      <p>Firebase and other providers may retain backups, security logs or service records according to product-specific terms. MyVerse cannot erase copies, screenshots or local caches held by other users or devices. Deletion in MyVerse does not propagate to GIPHY or Gemini logs.</p>
+    </section>
+
+    <section>
+      <h2>Your requests and contact</h2>
+      <p>You can ask us to access, correct or delete account information, or request review of individual content. We may verify that you control the account or content before acting. A request may be limited where records concern another person, are shared, are needed for an open investigation, or cannot be attributed reliably. We do not promise removal of copies held by other participants or provider-side records outside our control.</p>
+      <p><strong>Developer:</strong> Arakys<br><strong>App:</strong> MyVerse<br><strong>Support email (copy and paste; not a link):</strong> <code>mistyflamethecat@gmail.com</code></p>
+      <p>For information held independently by GIPHY, use the contact and rights process in <a href="https://support.giphy.com/hc/en-us/articles/360032872931-GIPHY-Privacy-Policy">GIPHY's privacy policy</a>. Google service-provider processing and any applicable Analytics data are subject to Google's service-specific terms and request procedures.</p>
+    </section>
+  </main>
+  <footer>© 2026 Arakys · MyVerse</footer>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e2a78">
+  <link rel="canonical" href="https://forgottenfoxy.github.io/myverse-legal/delete-account/">
+  <title>MyVerse account deletion</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.65 system-ui, sans-serif; color: #24243a; background: #f8f8fc; }
+    header { padding: 38px 20px; text-align: center; color: #fff; background: #1e2a78; }
+    header h1 { margin: 0 0 6px; }
+    main { max-width: 820px; margin: 28px auto; padding: 0 18px; }
+    nav, section { margin-bottom: 18px; padding: 22px; background: #fff; border-radius: 12px; }
+    h2 { margin-top: 0; color: #1e2a78; }
+    a { color: #5142bd; }
+    footer { padding: 24px; text-align: center; color: #666; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MyVerse</h1>
+    <p>Account and individual content deletion</p>
+  </header>
+  <main>
+    <nav aria-label="Legal pages">
+      <a href="../">MyVerse deletion information</a> ·
+      <a href="../privacy-policy/">Privacy policy</a>
+    </nav>
+    <p><strong>Developer:</strong> Arakys · <strong>Last updated:</strong> December 2026</p>
+
+    <section id="account-deletion">
+      <h2>Request account deletion</h2>
+      <p>In MyVerse, open Settings and choose <strong>Delete Account</strong>. Account deletion is irreversible. The request runs through an asynchronous cleanup workflow; the app's status is the way to check its progress. No fixed completion time is promised.</p>
+      <p>If you cannot access your account, copy and paste this address into your email app (it is plain text, not a link): <code>mistyflamethecat@gmail.com</code>. Use the subject <strong>MyVerse Account Deletion</strong> and include your MyVerse username. We may ask for reasonable proof that you control the account. Never send your password or a sign-in verification code.</p>
+      <p>The workflow removes or redacts account-linked data where the system can establish ownership and safely process it. Shared community content and other people's data are not deleted just because one account is deleted. Media whose owner cannot be established is not assigned to an account from a UID-looking path alone; an unresolved legacy object may require operator review and may remain until ownership is resolved.</p>
+    </section>
+
+    <section id="individual-content">
+      <h2>Request deletion of individual content</h2>
+      <p>You can request removal of particular content without deleting your account. Use the in-app controls below where available. If a control is unavailable or does not address the content, copy and paste <code>mistyflamethecat@gmail.com</code> into your email app with the subject <strong>MyVerse Content Deletion Request</strong>. Include the content type, community or conversation, a link or item ID if available, and enough detail to locate it. Do not send passwords or verification codes. We may verify the request and consider other participants' rights, safety records, shared ownership and legal obligations before acting.</p>
+      <h3>Posts and comments</h3>
+      <ul>
+        <li><strong>Posts:</strong> Open the post's menu and choose Delete. The current action deletes the post record. Comments are separate records and may remain; delete them individually where the option is available.</li>
+        <li><strong>Comments:</strong> Open the comment's menu and choose Delete. This removes that comment record. Deleting a comment does not delete the parent post.</li>
+        <li><strong>Profile-wall comments:</strong> Use the comment's Delete comment control. This removes that wall comment record; it does not remove copies or separate media objects.</li>
+      </ul>
+      <p>These controls do not themselves delete the underlying uploaded Storage object. A media file may remain after its post or message reference is removed; contact support if you need a specific uploaded file reviewed. We delete an object only when its ownership can be established and it is not shared.</p>
+      <h3>Community messages and direct messages</h3>
+      <ul>
+        <li><strong>Community messages:</strong> Where the Erase control is available to the message author or an authorized moderator, it removes the message document. It does not automatically remove replies, quoted text, screenshots, or copies saved by other people.</li>
+        <li><strong>Direct messages:</strong> <em>Delete All</em> replaces the message body with a deletion placeholder and clears its image URL list, but retains a tombstone record and conversation structure. <em>Remove</em> hides the message for your account only; other participants may still see it. Leaving a conversation hides its history for you; it does not delete the conversation history for everyone.</li>
+      </ul>
+      <p>Removing a message from MyVerse cannot erase copies, screenshots, notifications, or content already seen or saved by another participant. Reply previews or historical references may remain. Account deletion separately redacts the deleting account's supported message content; it does not erase other participants' messages.</p>
+    </section>
+
+    <section id="moderation-retention">
+      <h2>Moderation and safety retention</h2>
+      <p>Moderation reports may be retained while an investigation is open. An investigation that is reopened is active again. There is no fixed maximum retention period for an open, reopened, or otherwise unresolved report.</p>
+      <p>For a report whose closure is verified by the server, the 90-day retention period starts from that verified closure—not from report creation or account deletion. A daily cleanup job makes eligible closed reports available for deletion after that period, so actual deletion may occur later. Historical reports with an unverified closure may require operator review and have no guaranteed deletion date.</p>
+      <p>Some limited report fields may be kept to preserve safety context. The backend replaces the deleted account's UID in supported fields with a deletion-job-specific pseudonym and removes free-text descriptions and selected identifying snapshots. A pseudonym is not the original UID, but pseudonymization is not a promise that every retained record is impossible to associate with its context. References to other people or a community may remain where needed for the report.</p>
+    </section>
+
+    <section id="other-retention">
+      <h2>Copies and service-provider retention</h2>
+      <p>Other participants may retain messages or media they received, and local caches or screenshots on other devices are outside MyVerse's deletion control. Firebase/Google Cloud may retain provider-side backups or service records under product-specific terms. An account deletion request in MyVerse does not send a deletion request for GIPHY search logs or Gemini service logs; see the <a href="../privacy-policy/">privacy policy</a> for the integrations found in the app source.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p><strong>Developer:</strong> Arakys<br><strong>App:</strong> MyVerse<br><strong>Support email (copy and paste):</strong> <code>mistyflamethecat@gmail.com</code></p>
+    </section>
+  </main>
+  <footer>© 2026 Arakys · MyVerse</footer>
+</body>
+</html>
